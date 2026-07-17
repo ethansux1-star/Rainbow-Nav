@@ -1,17 +1,10 @@
-body {
-    font-family: Arial, sans-serif;
-    margin: 0;
-    padding: 0;
-}
 
 h1 {
     text-align: center;
-    margin-top: 50px;
 }
 
 p {
     text-align: center;
-    font-size: 18px;
 }
 
 nav {
@@ -23,7 +16,9 @@ nav ul {
     list-style-type: none;
     margin: 0;
     padding: 0;
-    display: flex;
+    display: flex; /* Allows the direct children to be displayed in a row. Allows things like justify and align. 
+    Works if there's more than one child. Like the UL has multiple children, the lists. 
+    But the lists only have 1 child, the link, even if there are more than 1 list */
     justify-content: center;
 }
 
@@ -33,9 +28,10 @@ nav ul li {
 
 nav ul li a {
     text-decoration: none;
-    color: #333;
     font-weight: bold;
-    display: inline-block;
+    display: inline-block;  /* Uses the format of the inline element while maintaining its block-level properties */
+                            /* !The inline will keep stretching until no space is left, immutable, 
+                            while block takes up all space thats given, but is mutable */
 }
 
 nav ul li a:hover {
